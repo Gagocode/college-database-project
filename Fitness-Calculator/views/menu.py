@@ -14,3 +14,10 @@ def get_user_choice():
     choice = input("Digite sua opção: ")
     return choice
 
+def show_user_choice(choice):
+    if choice == '1':
+        print("Você escolheu calcular o IMC.")
+    elif choice == '2':
+        print("Você escolheu calcular a Taxa Metabólica Basal.")
+    elif choice == '3':
+        print("Você escolheu sair do programa.")
